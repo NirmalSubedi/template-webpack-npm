@@ -1,0 +1,41 @@
+:root {
+    --color-primary: #ccdeff;
+    --color-secondary: #df2f2a;
+    --color-secondary-dark: hsl(2, 74%, 42%);
+    --color-text-black: #000;
+    --color-text-light: #fff;
+
+    --font-family-base: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    --font-size-display-heading: 3.5rem;
+    --font-size-heading1: 2.5rem;
+    --font-size-heading2: 2.25rem;
+    --font-size-heading3: 2.00rem;
+    --font-size-heading4: 1.75rem;
+    --font-size-heading5: 1.50rem;
+    --font-size-heading6: 1.25rem;
+    --font-size-base: 1rem;
+    --font-weight-bold: 600;
+
+    --line-height-head: 1.1;
+    --line-height-body: 1.6;
+
+    --spacing-unit: 1rem;
+    --spacing-small: calc(var(--spacing-unit) * 0.5);
+    --spacing-base: var(--spacing-unit);
+    --spacing-large: calc(var(--spacing-unit) * 3);
+    --spacing-larger: calc(var(--spacing-unit) * 3);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+}
+
+body {
+    background-color: rebeccapurple;
+}
