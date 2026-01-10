@@ -1,4 +1,4 @@
 import "./styles.css";
-import { testLink } from "./helper.js"
+import * as logic from "./logic.js";
+import * as display  from "./display.js";
 
-testLink();

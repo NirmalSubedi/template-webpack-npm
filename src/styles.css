@@ -1,41 +1,78 @@
 :root {
-    --color-primary: #ccdeff;
-    --color-secondary: #df2f2a;
-    --color-secondary-dark: hsl(2, 74%, 42%);
-    --color-text-black: #000;
-    --color-text-light: #fff;
+  /* Colors */
+  --clr-primary: hsl(123, 68%, 48%);
+  --clr-secondary: hsl(27, 79%, 74%);
+  --clr-accent: hsl(97, 76%, 61%);
+  --clr-text: hsl(243, 76, 5);
+  --clr-bg: hsl(240, 60, 99);
 
-    --font-family-base: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
-    --font-size-display-heading: 3.5rem;
-    --font-size-heading1: 2.5rem;
-    --font-size-heading2: 2.25rem;
-    --font-size-heading3: 2.00rem;
-    --font-size-heading4: 1.75rem;
-    --font-size-heading5: 1.50rem;
-    --font-size-heading6: 1.25rem;
-    --font-size-base: 1rem;
-    --font-weight-bold: 600;
+  /* Font Family */
+  --ff-system-ui: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+  --ff-one: var(--ff-system-ui);
 
-    --line-height-head: 1.1;
-    --line-height-body: 1.6;
-
-    --spacing-unit: 1rem;
-    --spacing-small: calc(var(--spacing-unit) * 0.5);
-    --spacing-base: var(--spacing-unit);
-    --spacing-large: calc(var(--spacing-unit) * 3);
-    --spacing-larger: calc(var(--spacing-unit) * 3);
+  /* Font Sizes */
+  --font-scale: 1.25;
+  --fs-x-small: calc(var(--fs-small) / var(--font-scale));
+  --fs-small: calc(var(--fs-p) / var(--font-scale));
+  --fs-p: 1rem;
+  --fs-h6: calc(var(--fs-p) * var(--font-scale));
+  --fs-h5: calc(var(--fs-h6) * var(--font-scale));
+  --fs-h4: calc(var(--fs-h5) * var(--font-scale));
+  --fs-h3: calc(var(--fs-h4) * var(--font-scale));
+  --fs-h2: calc(var(--fs-h3) * var(--font-scale));
+  --fs-h1: calc(var(--fs-h2) * var(--font-scale));
 }
 
 *,
 *::before,
 *::after {
-    box-sizing: border-box;
+  box-sizing: border-box;
 }
 
-* {
-    margin: 0;
+*:not(dialog) {
+  margin: 0;
 }
 
 body {
-    background-color: rebeccapurple;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  background-color: var(--clr-bg);
+  color: var(--clr-text);
+  font-family: var(--ff-one);
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  line-height: 1.1;
 }
