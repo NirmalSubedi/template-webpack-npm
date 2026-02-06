@@ -12,10 +12,11 @@ export default defineConfig([
     },
     rules: {
       "semi": "error",
+      "no-eval": "error",
       "prefer-const": "error",
       "fun-style": "expression",
-      "default-case": ["error"],
       "max-depth": ["error", 3], // 3 nested blocks
+      "no-implied-eval": "error",
       "default-case-last": "error",
       "no-unassigned-vars": "error",
       "no-unreachable-loop": "error",
