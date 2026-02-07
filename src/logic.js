@@ -1,5 +1,5 @@
-function logic() {
-    
-}
+const logic = () => {
 
-export {logic};
+};
+
+export { logic };

@@ -25,7 +25,6 @@ export default defineConfig([
       "no-script-url": "error",
       "prefer-spread": "error",
       "no-extra-label": "error",
-      "fun-style": "expression",
       "max-depth": ["error", 2], // 2 nested blocks
       "prefer-template": "error",
       "no-useless-call": "error",
@@ -53,6 +52,7 @@ export default defineConfig([
       "no-useless-constructor": "error",
       "require-atomic-updates": "error", // Discourage race condition with assignments using await or yield
       "no-useless-computed-key": "error",
+      "func-style": ["error", "expression"],
       "no-template-curly-in-string": "error",
       "prefer-promise-reject-errors": "error",
       "no-unmodified-loop-condition": "error",
