@@ -19,7 +19,6 @@ export default defineConfig([
       "new-cap": "error",
       "no-caller": "error",
       "no-console": "error",
-      "no-sequences": "error",
       "no-label-var": "error",
       "no-lonely-if": "error",
       "no-script-url": "error",
@@ -59,7 +58,7 @@ export default defineConfig([
       "prefer-exponentiation-operator": "error",
       "no-undef": ["error", { "typeof": true }],
       "max-lines-per-function": ["error", { "max": 60 }], // Max 60 lines for function
-      "prefer-const": ["error", {"destructuring": "all"}],
+      "prefer-const": ["error", { "destructuring": "all" }],
       "eqeqeq": ["error", "always", { "null": "ignore" }],
       "use-isnan": ["error", { "enforceForIndexOf": true }],
       "no-duplicate-imports": ["error", { includeExports: true }],
@@ -74,6 +73,7 @@ export default defineConfig([
       "dot-notation": ["error", { "allowKeywords": false, "allowPattern": "^[a-z]+(_[a-z]+)+$" }],
       "prefer-destructuring": ["error", { "object": true }, { "enforceForRenamedProperties": true }],
       "capitalized-comments": ["error", "always", { "ignorePattern": "falls through", "ignoreInlineComments": true, "ignoreConsecutiveComments": true }],
+      "no-restricted-syntax": ["error",{ "selector": "SequenceExpression", "message": "The comma operator is confusing and a common mistake. Don't use it!" }],
     },
   },
 ]);
