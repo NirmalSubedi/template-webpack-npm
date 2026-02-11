@@ -1,5 +1,3 @@
-const logic = () => {
-
-};
+const logic = () => {};
 
 export { logic };

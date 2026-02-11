@@ -1,5 +1,3 @@
-const renderPage = () => {
-
-};
+const renderPage = () => {};
 
 export { renderPage };

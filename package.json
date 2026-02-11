@@ -10,7 +10,11 @@
     "chrome": "~/open-chrome.sh http://localhost:8080/",
     "deploy": "git subtree push --prefix dist origin gh-pages",
     "lint": "eslint .",
-    "lint:fix": "eslint . --fix"
+    "lint:fix": "npm run lint -- --fix",
+    "format": "prettier . --check",
+    "format:fix": "prettier . --write",
+    "check": "npm run lint && npm run format",
+    "clean": "npm run lint:fix && npm run format:fix"
   },
   "keywords": [],
   "author": "Nirmal Subedi",
