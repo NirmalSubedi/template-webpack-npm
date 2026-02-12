@@ -14,7 +14,7 @@
     "format": "prettier . --check",
     "format:fix": "prettier . --write",
     "check": "npm run lint && npm run format",
-    "clean": "npm run lint:fix && npm run format:fix"
+    "fix": "npm run lint:fix && npm run format:fix"
   },
   "keywords": [],
   "author": "Nirmal Subedi",
