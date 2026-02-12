@@ -18,7 +18,10 @@
     "prepare": "husky"
   },
   "lint-staged": {
-    "**/*": "npm run fix"
+    "**/*": [
+      "eslint",
+      "prettier --write --ignore-unknown"
+    ]
   },
   "keywords": [],
   "author": "Nirmal Subedi",
