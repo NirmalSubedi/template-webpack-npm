@@ -12,3 +12,5 @@ Webpack development environment template.
 - `.gitignore` file for removing git tracking.
 - `dist` directory for project deployment files.
 - `node_modules` directory for storing npm packages.
+- eslint for linting.
+- prettier for formatting.
