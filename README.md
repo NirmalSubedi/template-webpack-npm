@@ -5,7 +5,6 @@ Webpack development environment template.
 ### Contains
 
 - webpack config files for development and production.
-<!-- blank line spaces out list -->
 - npm for package management.
 - npm scripts in `package.json` for common commands.
 - `src` directory for project source code.
