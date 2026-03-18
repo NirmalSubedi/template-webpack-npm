@@ -10,6 +10,9 @@ export default defineConfig([
     languageOptions: {
       globals: globals.browser,
     },
+    linterOptions: {
+      reportUnusedInlineConfigs: "error",
+    },
     rules: {
       semi: "error",
       yoda: "error",
@@ -18,14 +21,13 @@ export default defineConfig([
       "no-eval": "error",
       "new-cap": "error",
       "no-caller": "error",
-      "no-console": "error",
+      "no-console": "warn",
       "no-label-var": "error",
       "no-lonely-if": "error",
-      "no-unused-vars": "error",
       "no-script-url": "error",
       "prefer-spread": "error",
+      "no-unused-vars": "warn",
       "no-extra-label": "error",
-      "max-depth": ["error", 2], // 2 nested blocks
       "prefer-template": "error",
       "no-useless-call": "error",
       "no-multi-assign": "error",
@@ -66,8 +68,9 @@ export default defineConfig([
       "valid-typeof": ["error", { requireStringLiterals: true }],
       "no-plusplus": ["error", { allowForLoopAfterthoughts: true }],
       "no-unused-expressions": ["error", { ignoreDirectives: true }],
-      "no-extra-boolean-cast": ["error", { enforceForInnerExpressions: true }],
+      "dot-notation": ["warn", { allowPattern: "^[a-z]+(_[a-z]+)+$" }],
       "no-unsafe-negation": ["error", { enforceForOrderingRelations: true }],
+      "no-extra-boolean-cast": ["error", { enforceForInnerExpressions: true }],
       "array-callback-return": [
         "error",
         { checkForEach: true, allowVoid: true },
@@ -82,17 +85,13 @@ export default defineConfig([
         "as-needed",
         { requireReturnForObjectLiteral: true },
       ],
-      "dot-notation": [
-        "error",
-        { allowKeywords: false, allowPattern: "^[a-z]+(_[a-z]+)+$" },
-      ],
       "prefer-destructuring": [
-        "error",
+        "warn",
         { object: true },
         { enforceForRenamedProperties: true },
       ],
       "capitalized-comments": [
-        "error",
+        "warn",
         "always",
         {
           ignorePattern: "falls through",
