@@ -108,4 +108,15 @@ export default defineConfig([
       ],
     },
   },
+  {
+    files: ["**/*.{test,spec}.js"],
+    languageOptions: {
+      globals: {
+        ...globals.jest,
+      },
+    },
+    rules: {
+      "no-undef": "warn",
+    },
+  },
 ]);
