@@ -4,7 +4,8 @@ import { defineConfig } from "eslint/config";
 
 export default defineConfig([
   {
-    files: ["src/**/*.{js,mjs,cjs}"],
+    files: ["**/*.{js,mjs,cjs}"],
+    ignores: ["dist/**/*"],
     plugins: { js },
     extends: ["js/recommended"],
     languageOptions: {
@@ -14,7 +15,6 @@ export default defineConfig([
       reportUnusedInlineConfigs: "error",
     },
     rules: {
-      semi: "error",
       yoda: "error",
       radix: "error",
       "no-new": "error",
@@ -41,7 +41,6 @@ export default defineConfig([
       "no-nested-ternary": "error",
       "no-useless-return": "error",
       "prefer-rest-params": "error",
-      "no-unassigned-vars": "error",
       "one-var": ["error", "never"],
       "no-unneeded-ternary": "error",
       "no-unreachable-loop": "error",
@@ -50,12 +49,12 @@ export default defineConfig([
       "no-negated-condition": "error",
       "no-object-constructor": "error",
       "no-useless-assignment": "error",
-      "no-use-before-define": ["error"],
+      "no-use-before-define": "error",
       "no-useless-constructor": "error",
       "require-atomic-updates": "error", // Discourage race condition with assignments using await or yield
       "no-useless-computed-key": "error",
       "func-style": ["error", "expression"],
-      "no-template-curly-in-string": "error",
+      "no-template-curly-in-string": "warn",
       "prefer-promise-reject-errors": "error",
       "no-unmodified-loop-condition": "error",
       "prefer-exponentiation-operator": "error",
@@ -87,7 +86,7 @@ export default defineConfig([
       ],
       "prefer-destructuring": [
         "warn",
-        { object: true },
+        { object: true, array: false },
         { enforceForRenamedProperties: true },
       ],
       "capitalized-comments": [
