@@ -3,8 +3,8 @@
   --clr-primary: hsl(123, 68%, 48%);
   --clr-secondary: hsl(27, 79%, 74%);
   --clr-accent: hsl(97, 76%, 61%);
-  --clr-text: hsl(243, 76, 5);
-  --clr-bg: hsl(240, 60, 99);
+  --clr-text: hsl(243, 76%, 5%);
+  --clr-bg: hsl(240, 60%, 99%);
 
   /* Font Family */
   --ff-system-ui:
