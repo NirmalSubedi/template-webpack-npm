@@ -17,22 +17,22 @@ export default {
   ],
   module: {
     rules: [
-      // html image loader - to remove run 'npm uninstall --save-dev html-loader'
+      // Html image loader - to remove run 'npm uninstall --save-dev html-loader'
       {
         test: /\.html/i,
         loader: "html-loader",
       },
-      // css loader
+      // Css loader
       {
         test: /\.css$/i,
         use: ["style-loader", "css-loader"],
       },
-      // js image loader
+      // Js image loader
       {
         test: /\.(png|svg|jpg|jpeg|gif)$/i,
         type: "asset/resource",
       },
-      // font files loader
+      // Font files loader
       {
         test: /\.(woff|woff2|eot|ttf|otf)$/i,
         type: "asset/resource",
