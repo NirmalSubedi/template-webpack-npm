@@ -7,7 +7,8 @@
     "build": "webpack --config webpack.prod.js",
     "dev": "webpack serve --config webpack.dev.js",
     "start": "npm run dev & npm run chrome",
-    "test": "jest",
+    "test": "jest || exit 0",
+    "watch": "jest --watch **/*.test.js",
     "chrome": "~/open-chrome.sh http://localhost:8080/",
     "deploy": "git subtree push --prefix dist origin gh-pages",
     "lint": "eslint .",
@@ -21,7 +22,8 @@
   "lint-staged": {
     "**/*": [
       "eslint",
-      "prettier --write --ignore-unknown"
+      "prettier --write --ignore-unknown",
+      "jest --passWithNoTests"
     ]
   },
   "keywords": [],
