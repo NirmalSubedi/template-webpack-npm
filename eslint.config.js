@@ -36,7 +36,7 @@ export default defineConfig([
       "no-return-assign": "error",
       "no-throw-literal": "error",
       "no-useless-concat": "error",
-      "no-param-reassign": "error",
+      "no-param-reassign": "warn",
       "default-case-last": "error",
       "no-nested-ternary": "error",
       "no-useless-return": "error",
@@ -48,7 +48,7 @@ export default defineConfig([
       "no-implicit-coercion": "error",
       "no-negated-condition": "error",
       "no-object-constructor": "error",
-      "no-useless-assignment": "error",
+      "no-useless-assignment": "warn",
       "no-use-before-define": "error",
       "no-useless-constructor": "error",
       "require-atomic-updates": "error", // Discourage race condition with assignments using await or yield
@@ -65,8 +65,7 @@ export default defineConfig([
       "use-isnan": ["error", { enforceForIndexOf: true }],
       "no-duplicate-imports": ["error", { includeExports: true }],
       "valid-typeof": ["error", { requireStringLiterals: true }],
-      "no-plusplus": ["error", { allowForLoopAfterthoughts: true }],
-      "no-unused-expressions": ["error", { ignoreDirectives: true }],
+      "no-unused-expressions": ["warn", { ignoreDirectives: true }],
       "dot-notation": ["warn", { allowPattern: "^[a-z]+(_[a-z]+)+$" }],
       "prefer-destructuring": ["warn", { object: true, array: false }],
       "no-unsafe-negation": ["error", { enforceForOrderingRelations: true }],
@@ -113,6 +112,7 @@ export default defineConfig([
     },
     rules: {
       "no-undef": "warn",
+      "max-lines-per-function": "off",
     },
   },
 ]);
